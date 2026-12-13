@@ -1,0 +1,975 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Melinda Salon — Hair, Spa, Massage & Eyelash Studio | Jl. Ciawitali</title>
+  <meta name="description" content="Melinda Salon di Jl. Ciawitali menghadirkan perawatan rambut, body massage relaksasi, dan eyelash extensions eksklusif dalam balutan estetika pink blush dan putih elegan." />
+
+  <!-- Google Fonts: Cormorant Garamond & Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            alabaster: '#FFFDFC',
+            blush: {
+              50: '#FDF6F7',
+              100: '#FAEBEF',
+              200: '#F4D5DF',
+              300: '#EAB5C6',
+              400: '#D989A2',
+              500: '#B85D7A',
+              600: '#9A4460',
+              900: '#3D1824',
+            },
+            champagne: {
+              100: '#F9F3EC',
+              300: '#E6D2BC',
+              500: '#C5A075',
+              700: '#8F6D46',
+            },
+            charcoal: {
+              900: '#241B1E',
+              700: '#4A3B40',
+              500: '#6E5D63',
+            }
+          },
+          fontFamily: {
+            serif: ['"Cormorant Garamond"', 'Georgia', 'serif'],
+            sans: ['"Plus Jakarta Sans"', '-apple-system', 'BlinkMacSystemFont', 'sans-serif'],
+          },
+          boxShadow: {
+            'editorial': '0 18px 40px -15px rgba(154, 68, 96, 0.10)',
+            'drawer': '-12px 0 40px rgba(36, 27, 30, 0.12)',
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    :root {
+      --bg-primary: #FFFDFC;
+      --bg-secondary: #FDF6F7;
+      --accent-rose: #9A4460;
+      --accent-gold: #C5A075;
+      --text-main: #241B1E;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+    }
+
+    body {
+      background-color: var(--bg-primary);
+      color: var(--text-main);
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      overflow-x: hidden;
+    }
+
+    h1, h2, h3, h4, .font-editorial {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+    }
+
+    .cv-auto {
+      content-visibility: auto;
+      contain-intrinsic-size: 1px 720px;
+    }
+
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+    .no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+
+    .writing-vertical {
+      writing-mode: vertical-rl;
+      text-orientation: mixed;
+    }
+
+    .atelier-gradient {
+      background:
+        radial-gradient(circle at 90% 10%, rgba(244, 213, 223, 0.42) 0%, rgba(255, 253, 252, 0) 48%),
+        radial-gradient(circle at 8% 75%, rgba(249, 243, 236, 0.85) 0%, rgba(255, 253, 252, 0) 45%);
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-blush-200 selection:text-charcoal-900 pb-20 md:pb-0">
+
+  <!-- Minimalist Floating Top Header -->
+  <header class="sticky top-0 z-40 bg-alabaster/95 border-b border-blush-200/70">
+    <div class="max-w-7xl mx-auto px-5 sm:px-8 h-16 sm:h-20 flex items-center justify-between">
+      <!-- Left: Hamburger / Menu Trigger on Mobile & Quick Links on Desktop -->
+      <div class="flex items-center gap-6">
+        <button id="mobile-menu-btn" type="button" aria-label="Buka menu navigasi" aria-expanded="false" class="md:hidden w-11 h-11 -ml-2 flex items-center justify-center rounded-full text-charcoal-900 active:bg-blush-50">
+          <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 7.5h16.5M3.75 12h11.25M3.75 16.5h16.5" />
+          </svg>
+        </button>
+
+        <nav aria-label="Navigasi Kiri" class="hidden md:flex items-center gap-7 text-[11px] tracking-[0.2em] uppercase font-semibold text-charcoal-700">
+          <a href="#editorial-menu" class="hover:text-blush-600 transition-colors py-2">Treatment Index</a>
+          <a href="#rituals" class="hover:text-blush-600 transition-colors py-2">Signature Packages</a>
+          <a href="#sanctuary" class="hover:text-blush-600 transition-colors py-2">Studio Ciawitali</a>
+        </nav>
+      </div>
+
+      <!-- Center: Couture Monogram & Wordmark -->
+      <a href="#" class="text-center group focus:outline-none">
+        <span class="font-editorial text-2xl sm:text-[28px] font-semibold tracking-[0.16em] uppercase text-charcoal-900 block leading-none">
+          Melinda Salon
+        </span>
+        <span class="text-[9px] tracking-[0.32em] uppercase text-champagne-700 font-semibold block mt-1">
+          Jl. Ciawitali • Beauty & Spa
+        </span>
+      </a>
+
+      <!-- Right: Ritual Bag Trigger (Interactive Multi-Service Drawer) -->
+      <div class="flex items-center gap-3">
+        <button id="open-bag-btn" type="button" aria-label="Buka keranjang reservasi" class="min-h-[44px] px-4 sm:px-5 rounded-full border border-blush-300 bg-blush-50/80 hover:bg-blush-600 hover:text-white hover:border-blush-600 text-charcoal-900 text-xs tracking-[0.14em] uppercase font-semibold inline-flex items-center gap-2.5 transition-colors">
+          <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M15.75 10.5V6a3.75 3.75 0 1 0-7.5 0v4.5m11.356-1.993 1.263 12c.07.665-.45 1.243-1.119 1.243H4.25a1.125 1.125 0 0 1-1.12-1.243l1.264-12A1.125 1.125 0 0 1 5.513 7.5h12.974c.576 0 1.059.435 1.119 1.007Z" />
+          </svg>
+          <span class="hidden sm:inline">Booking Bag</span>
+          <span id="bag-count" class="w-5 h-5 rounded-full bg-blush-600 text-white text-[11px] flex items-center justify-center font-bold">0</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobile-menu" class="hidden md:hidden bg-alabaster border-b border-blush-200 px-6 py-5 shadow-editorial">
+      <nav aria-label="Navigasi Mobile" class="flex flex-col space-y-1 text-xs tracking-[0.18em] uppercase font-semibold text-charcoal-900">
+        <a href="#editorial-menu" class="py-3.5 border-b border-blush-100 active:text-blush-600">01. Menu Perawatan</a>
+        <a href="#rituals" class="py-3.5 border-b border-blush-100 active:text-blush-600">02. Paket & Promo</a>
+        <a href="#sanctuary" class="py-3.5 border-b border-blush-100 active:text-blush-600">03. Lokasi Jl. Ciawitali</a>
+        <a href="#journal" class="py-3.5 active:text-blush-600">04. Testimoni Klien</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- 1. ASYMMETRIC MAGAZINE HERO (Staggered Overlap Layout) -->
+    <section class="relative atelier-gradient pt-8 pb-16 sm:pt-14 sm:pb-24 border-b border-blush-200/60 overflow-hidden">
+      <!-- Vertical Editorial Side Label (Desktop) -->
+      <div class="hidden xl:flex items-center gap-3 absolute left-6 top-1/2 -translate-y-1/2 writing-vertical rotate-180 text-[10px] tracking-[0.32em] uppercase text-champagne-700 font-semibold select-none" aria-hidden="true">
+        <span>Melinda Salon 2026</span>
+        <span class="w-px h-12 bg-champagne-500/50"></span>
+        <span>Jl. Ciawitali</span>
+      </div>
+
+      <div class="max-w-7xl mx-auto px-5 sm:px-8 lg:px-14">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-8 items-center">
+          
+          <!-- Left Editorial Headline Column -->
+          <div class="lg:col-span-6 space-y-6">
+            <div class="flex items-center gap-3">
+              <span class="h-px w-10 bg-blush-600"></span>
+              <span class="text-[11px] tracking-[0.26em] uppercase text-blush-600 font-semibold">Melinda Salon • Jl. Ciawitali</span>
+            </div>
+
+            <h1 class="text-[42px] sm:text-6xl lg:text-[66px] font-medium text-charcoal-900 leading-[1.04] tracking-tight">
+              Sentuhan <span class="italic font-normal text-blush-600">Anggun</span> untuk Rambut, Wajah & Relaksasi Anda.
+            </h1>
+
+            <p class="text-sm sm:text-base text-charcoal-700 leading-relaxed max-w-lg">
+              Nikmati suasana ruang perawatan bernuansa putih bersih dan soft-pink yang menenangkan di Jl. Ciawitali. Spesialis <em>eyelash extensions</em> natural, <em>body massage</em> relaksasi, serta tata rambut modern.
+            </p>
+
+            <!-- Editorial Action Row -->
+            <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-3.5 pt-2">
+              <a href="#editorial-menu" class="min-h-[50px] px-8 rounded-full bg-blush-600 text-white text-xs tracking-[0.18em] uppercase font-semibold inline-flex items-center justify-center gap-3 hover:bg-blush-900 active:scale-[0.99] transition-all shadow-editorial">
+                <span>Pilih Perawatan</span>
+                <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M19.5 13.5 12 21m0 0-7.5-7.5M12 21V3" />
+                </svg>
+              </a>
+              <button type="button" data-quick-book="Paket Signature Relaxing Massage (500K)" data-quick-price="500000" class="min-h-[50px] px-7 rounded-full bg-white border border-blush-300 text-charcoal-900 text-xs tracking-[0.16em] uppercase font-semibold hover:border-blush-600 active:bg-blush-50 transition-colors">
+                Booking Massage 500K
+              </button>
+            </div>
+
+            <!-- Compact Strip Highlights -->
+            <div class="pt-6 border-t border-blush-200/80 flex flex-wrap items-center gap-x-8 gap-y-3 text-xs text-charcoal-700">
+              <div class="flex items-center gap-2">
+                <span class="w-2 h-2 rounded-full bg-blush-600"></span>
+                <span><strong>Private</strong> Ruang Spa Nyaman</span>
+              </div>
+              <div class="flex items-center gap-2">
+                <span class="w-2 h-2 rounded-full bg-champagne-500"></span>
+                <span><strong>Hygienic</strong> Bulu Mata Sutra Premium</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Staggered Lookbook Collage -->
+          <div class="lg:col-span-6 relative">
+            <div class="relative grid grid-cols-12 gap-4 items-end">
+              <!-- Primary Tall Portrait -->
+              <div class="col-span-8 sm:col-span-8 rounded-t-[160px] rounded-b-3xl overflow-hidden bg-blush-100 aspect-[3/4] shadow-editorial border border-white">
+                <img
+                  src="https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&fit=crop&w=850&q=80"
+                  alt="Interior Melinda Salon Jl. Ciawitali bernuansa putih porselen dan pink lembut"
+                  width="680"
+                  height="900"
+                  fetchpriority="high"
+                  decoding="async"
+                  class="w-full h-full object-cover"
+                />
+              </div>
+
+              <!-- Secondary Overlapping Detail Card -->
+              <div class="col-span-4 sm:col-span-4 space-y-4 pb-4">
+                <div class="rounded-2xl overflow-hidden aspect-[3/4] bg-blush-100 border-2 border-white shadow-editorial">
+                  <img
+                    src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=500&q=80"
+                    alt="Perawatan kecantikan dan relaksasi di Melinda Salon"
+                    width="400"
+                    height="530"
+                    decoding="async"
+                    class="w-full h-full object-cover"
+                  />
+                </div>
+                <div class="p-3.5 sm:p-4 rounded-2xl bg-white border border-blush-200/80 shadow-sm">
+                  <p class="font-editorial text-2xl sm:text-3xl font-semibold text-blush-600 leading-none">4.95</p>
+                  <p class="text-[10px] tracking-[0.14em] uppercase text-charcoal-500 font-semibold mt-1">Rating Pelanggan</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. INTERACTIVE EDITORIAL TREATMENT INDEX (Magazine Table-of-Contents + Live Preview) -->
+    <section id="editorial-menu" class="cv-auto py-16 sm:py-24 bg-alabaster">
+      <div class="max-w-7xl mx-auto px-5 sm:px-8">
+        <!-- Header & Category Pills -->
+        <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 pb-8 border-b border-blush-200">
+          <div>
+            <span class="text-xs tracking-[0.24em] uppercase text-blush-600 font-semibold block mb-2">Daftar Layanan</span>
+            <h2 class="text-3xl sm:text-5xl font-medium text-charcoal-900">Menu Perawatan Melinda Salon</h2>
+          </div>
+
+          <!-- Horizontal Swipeable Filter Tabs -->
+          <div role="tablist" aria-label="Filter Kategori Layanan" class="flex gap-2 overflow-x-auto no-scrollbar pb-1 -mx-5 px-5 sm:mx-0 sm:px-0">
+            <button type="button" role="tab" aria-selected="true" data-cat="all" class="cat-tab shrink-0 px-5 py-2.5 rounded-full text-xs tracking-[0.15em] uppercase font-semibold bg-charcoal-900 text-white transition-colors">
+              Semua Layanan
+            </button>
+            <button type="button" role="tab" aria-selected="false" data-cat="massage" class="cat-tab shrink-0 px-5 py-2.5 rounded-full text-xs tracking-[0.15em] uppercase font-semibold bg-blush-50 text-charcoal-700 border border-blush-200 hover:border-blush-600 transition-colors">
+              Massage & Spa
+            </button>
+            <button type="button" role="tab" aria-selected="false" data-cat="eyelash" class="cat-tab shrink-0 px-5 py-2.5 rounded-full text-xs tracking-[0.15em] uppercase font-semibold bg-blush-50 text-charcoal-700 border border-blush-200 hover:border-blush-600 transition-colors">
+              Eyelash Extensions
+            </button>
+            <button type="button" role="tab" aria-selected="false" data-cat="hair" class="cat-tab shrink-0 px-5 py-2.5 rounded-full text-xs tracking-[0.15em] uppercase font-semibold bg-blush-50 text-charcoal-700 border border-blush-200 hover:border-blush-600 transition-colors">
+              Hair & Nail
+            </button>
+          </div>
+        </div>
+
+        <!-- Split Layout: Left Interactive Index List + Right Sticky Visual Spotlight -->
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 pt-8 items-start">
+          
+          <!-- Left: Editorial Numbered List (7 Columns) -->
+          <div id="treatment-list" class="lg:col-span-7 divide-y divide-blush-200/80">
+            
+            <!-- Item 01 -->
+            <div data-cat="massage" data-title="Signature Full Body Massage & Rose Scrub (500K)" data-desc="Pijat relaksasi seluruh tubuh selama 120 menit menggunakan minyak aromaterapi mawar hangat, dilengkapi lulur pencerah tubuh dan totok wajah." data-duration="120 Menit" data-price="500000" data-img="https://images.unsplash.com/photo-1540555700478-4be289fbecef?auto=format&fit=crop&w=800&q=80" class="treatment-row group py-6 first:pt-2 flex flex-col sm:flex-row sm:items-center justify-between gap-4 cursor-pointer">
+              <div class="flex items-start gap-4 sm:gap-6">
+                <span class="font-editorial text-2xl sm:text-3xl italic text-champagne-700 pt-0.5">01</span>
+                <div>
+                  <div class="flex items-center gap-2.5">
+                    <span class="text-[10px] tracking-[0.2em] uppercase text-blush-600 font-semibold">Best Seller • Massage & Spa</span>
+                    <span class="text-xs text-charcoal-500">• 120 Menit</span>
+                  </div>
+                  <h3 class="text-2xl sm:text-[26px] font-semibold text-charcoal-900 group-hover:text-blush-600 transition-colors mt-0.5">
+                    Signature Full Body Massage & Rose Scrub
+                  </h3>
+                  <p class="text-sm text-charcoal-700 mt-1.5 max-w-md leading-relaxed">
+                    Paket massage 500k lengkap: pijat relaksasi tubuh, body scrub mawar, dan totok wajah.
+                  </p>
+                </div>
+              </div>
+
+              <div class="flex items-center justify-between sm:flex-col sm:items-end gap-3 pl-10 sm:pl-0 shrink-0">
+                <span class="font-editorial text-2xl font-semibold text-charcoal-900">Rp 500.000</span>
+                <button type="button" class="add-to-bag-btn min-h-[40px] px-4 rounded-full border border-blush-300 bg-white group-hover:bg-blush-600 group-hover:text-white group-hover:border-blush-600 text-charcoal-900 text-[11px] tracking-[0.15em] uppercase font-semibold transition-colors">
+                  + Tambah
+                </button>
+              </div>
+            </div>
+
+            <!-- Item 02 -->
+            <div data-cat="eyelash" data-title="Natural Classic & Russian Volume Eyelash" data-desc="Pemasangan eyelash extensions helai demi helai dengan bulu mata faux-mink super ringan dan lembut yang tidak menusuk kelopak mata." data-duration="90 Menit" data-price="350000" data-img="https://images.unsplash.com/photo-1515377905703-c4788e51af15?auto=format&fit=crop&w=800&q=80" class="treatment-row group py-6 flex flex-col sm:flex-row sm:items-center justify-between gap-4 cursor-pointer">
+              <div class="flex items-start gap-4 sm:gap-6">
+                <span class="font-editorial text-2xl sm:text-3xl italic text-champagne-700 pt-0.5">02</span>
+                <div>
+                  <div class="flex items-center gap-2.5">
+                    <span class="text-[10px] tracking-[0.2em] uppercase text-blush-600 font-semibold">Eyelash Extensions</span>
+                    <span class="text-xs text-charcoal-500">• 90 Menit</span>
+                  </div>
+                  <h3 class="text-2xl sm:text-[26px] font-semibold text-charcoal-900 group-hover:text-blush-600 transition-colors mt-0.5">
+                    Natural Classic & Russian Volume Eyelash
+                  </h3>
+                  <p class="text-sm text-charcoal-700 mt-1.5 max-w-md leading-relaxed">
+                    Bulu mata lentik natural maupun bervolume halus menggunakan lem rendah iritasi.
+                  </p>
+                </div>
+              </div>
+
+              <div class="flex items-center justify-between sm:flex-col sm:items-end gap-3 pl-10 sm:pl-0 shrink-0">
+                <span class="font-editorial text-2xl font-semibold text-charcoal-900">Rp 350.000</span>
+                <button type="button" class="add-to-bag-btn min-h-[40px] px-4 rounded-full border border-blush-300 bg-white group-hover:bg-blush-600 group-hover:text-white group-hover:border-blush-600 text-charcoal-900 text-[11px] tracking-[0.15em] uppercase font-semibold transition-colors">
+                  + Tambah
+                </button>
+              </div>
+            </div>
+
+            <!-- Item 03 -->
+            <div data-cat="eyelash" data-title="Wispy Anime & Wet Look Lash Extensions" data-desc="Desain bulu mata bertekstur wispy yang membingkai mata tampak lebih segar dan berbinar, lengkap dengan lash bath dan serum penguat akar." data-duration="105 Menit" data-price="420000" data-img="https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=800&q=80" class="treatment-row group py-6 flex flex-col sm:flex-row sm:items-center justify-between gap-4 cursor-pointer">
+              <div class="flex items-start gap-4 sm:gap-6">
+                <span class="font-editorial text-2xl sm:text-3xl italic text-champagne-700 pt-0.5">03</span>
+                <div>
+                  <div class="flex items-center gap-2.5">
+                    <span class="text-[10px] tracking-[0.2em] uppercase text-blush-600 font-semibold">Eyelash Extensions</span>
+                    <span class="text-xs text-charcoal-500">• 105 Menit</span>
+                  </div>
+                  <h3 class="text-2xl sm:text-[26px] font-semibold text-charcoal-900 group-hover:text-blush-600 transition-colors mt-0.5">
+                    Wispy Anime & Wet Look Lash Extensions
+                  </h3>
+                  <p class="text-sm text-charcoal-700 mt-1.5 max-w-md leading-relaxed">
+                    Gaya bulu mata wispy modern yang tahan hingga 4–5 minggu, termasuk lash spa.
+                  </p>
+                </div>
+              </div>
+
+              <div class="flex items-center justify-between sm:flex-col sm:items-end gap-3 pl-10 sm:pl-0 shrink-0">
+                <span class="font-editorial text-2xl font-semibold text-charcoal-900">Rp 420.000</span>
+                <button type="button" class="add-to-bag-btn min-h-[40px] px-4 rounded-full border border-blush-300 bg-white group-hover:bg-blush-600 group-hover:text-white group-hover:border-blush-600 text-charcoal-900 text-[11px] tracking-[0.15em] uppercase font-semibold transition-colors">
+                  + Tambah
+                </button>
+              </div>
+            </div>
+
+            <!-- Item 04 -->
+            <div data-cat="massage" data-title="Hot Stone & Aromatherapy Back Massage" data-desc="Terapi batu hangat vulkanik untuk melancarkan peredaran darah dan melepaskan ketegangan otot punggung, bahu, serta leher." data-duration="90 Menit" data-price="380000" data-img="https://images.unsplash.com/photo-1519415510236-718bdfcd89c8?auto=format&fit=crop&w=800&q=80" class="treatment-row group py-6 flex flex-col sm:flex-row sm:items-center justify-between gap-4 cursor-pointer">
+              <div class="flex items-start gap-4 sm:gap-6">
+                <span class="font-editorial text-2xl sm:text-3xl italic text-champagne-700 pt-0.5">04</span>
+                <div>
+                  <div class="flex items-center gap-2.5">
+                    <span class="text-[10px] tracking-[0.2em] uppercase text-blush-600 font-semibold">Massage & Spa</span>
+                    <span class="text-xs text-charcoal-500">• 90 Menit</span>
+                  </div>
+                  <h3 class="text-2xl sm:text-[26px] font-semibold text-charcoal-900 group-hover:text-blush-600 transition-colors mt-0.5">
+                    Hot Stone & Aromatherapy Back Massage
+                  </h3>
+                  <p class="text-sm text-charcoal-700 mt-1.5 max-w-md leading-relaxed">
+                    Pijat batu hangat dan minyak esensial untuk meredakan pegal dan stres.
+                  </p>
+                </div>
+              </div>
+
+              <div class="flex items-center justify-between sm:flex-col sm:items-end gap-3 pl-10 sm:pl-0 shrink-0">
+                <span class="font-editorial text-2xl font-semibold text-charcoal-900">Rp 380.000</span>
+                <button type="button" class="add-to-bag-btn min-h-[40px] px-4 rounded-full border border-blush-300 bg-white group-hover:bg-blush-600 group-hover:text-white group-hover:border-blush-600 text-charcoal-900 text-[11px] tracking-[0.15em] uppercase font-semibold transition-colors">
+                  + Tambah
+                </button>
+              </div>
+            </div>
+
+            <!-- Item 05 -->
+            <div data-cat="hair" data-title="Damask Rose Creambath & Silk Blowout" data-desc="Perawatan nutrisi batang rambut dengan krim ekstrak mawar, pijat kepala dan bahu selama 30 menit, serta penataan blowout lembut." data-duration="90 Menit" data-price="280000" data-img="https://images.unsplash.com/photo-1519699047748-de8e457a634e?auto=format&fit=crop&w=800&q=80" class="treatment-row group py-6 flex flex-col sm:flex-row sm:items-center justify-between gap-4 cursor-pointer">
+              <div class="flex items-start gap-4 sm:gap-6">
+                <span class="font-editorial text-2xl sm:text-3xl italic text-champagne-700 pt-0.5">05</span>
+                <div>
+                  <div class="flex items-center gap-2.5">
+                    <span class="text-[10px] tracking-[0.2em] uppercase text-blush-600 font-semibold">Hair & Nail</span>
+                    <span class="text-xs text-charcoal-500">• 90 Menit</span>
+                  </div>
+                  <h3 class="text-2xl sm:text-[26px] font-semibold text-charcoal-900 group-hover:text-blush-600 transition-colors mt-0.5">
+                    Damask Rose Creambath & Silk Blowout
+                  </h3>
+                  <p class="text-sm text-charcoal-700 mt-1.5 max-w-md leading-relaxed">
+                    Hair spa mawar lembut dengan pijat relaksasi bahu dan styling blowout tahan lama.
+                  </p>
+                </div>
+              </div>
+
+              <div class="flex items-center justify-between sm:flex-col sm:items-end gap-3 pl-10 sm:pl-0 shrink-0">
+                <span class="font-editorial text-2xl font-semibold text-charcoal-900">Rp 280.000</span>
+                <button type="button" class="add-to-bag-btn min-h-[40px] px-4 rounded-full border border-blush-300 bg-white group-hover:bg-blush-600 group-hover:text-white group-hover:border-blush-600 text-charcoal-900 text-[11px] tracking-[0.15em] uppercase font-semibold transition-colors">
+                  + Tambah
+                </button>
+              </div>
+            </div>
+
+            <!-- Item 06 -->
+            <div data-cat="hair" data-title="Soft Pink Gel Manicure & Hand Spa" data-desc="Perawatan kutikula rapi dengan kuteks gel nuansa nude-pink elegan, dilengkapi scrub tangan dan masker pelembap." data-duration="75 Menit" data-price="250000" data-img="https://images.unsplash.com/photo-1604654894610-df63bc536371?auto=format&fit=crop&w=800&q=80" class="treatment-row group py-6 flex flex-col sm:flex-row sm:items-center justify-between gap-4 cursor-pointer">
+              <div class="flex items-start gap-4 sm:gap-6">
+                <span class="font-editorial text-2xl sm:text-3xl italic text-champagne-700 pt-0.5">06</span>
+                <div>
+                  <div class="flex items-center gap-2.5">
+                    <span class="text-[10px] tracking-[0.2em] uppercase text-blush-600 font-semibold">Hair & Nail</span>
+                    <span class="text-xs text-charcoal-500">• 75 Menit</span>
+                  </div>
+                  <h3 class="text-2xl sm:text-[26px] font-semibold text-charcoal-900 group-hover:text-blush-600 transition-colors mt-0.5">
+                    Soft Pink Gel Manicure & Hand Spa
+                  </h3>
+                  <p class="text-sm text-charcoal-700 mt-1.5 max-w-md leading-relaxed">
+                    Manikur bersih dengan pilihan warna soft-pink glossy dan hand spa lembut.
+                  </p>
+                </div>
+              </div>
+
+              <div class="flex items-center justify-between sm:flex-col sm:items-end gap-3 pl-10 sm:pl-0 shrink-0">
+                <span class="font-editorial text-2xl font-semibold text-charcoal-900">Rp 250.000</span>
+                <button type="button" class="add-to-bag-btn min-h-[40px] px-4 rounded-full border border-blush-300 bg-white group-hover:bg-blush-600 group-hover:text-white group-hover:border-blush-600 text-charcoal-900 text-[11px] tracking-[0.15em] uppercase font-semibold transition-colors">
+                  + Tambah
+                </button>
+              </div>
+            </div>
+
+          </div>
+
+          <!-- Right: Sticky Editorial Preview Card (Desktop) -->
+          <aside class="hidden lg:block lg:col-span-5 sticky top-28">
+            <div class="rounded-[32px] bg-blush-50 border border-blush-200/80 p-6 shadow-editorial">
+              <div class="rounded-2xl overflow-hidden aspect-[4/3] bg-blush-100 mb-6">
+                <img
+                  id="preview-img"
+                  src="https://images.unsplash.com/photo-1540555700478-4be289fbecef?auto=format&fit=crop&w=800&q=80"
+                  alt="Pratinjau Perawatan Melinda Salon"
+                  width="640"
+                  height="480"
+                  class="w-full h-full object-cover"
+                />
+              </div>
+              <div class="flex items-center justify-between text-xs tracking-[0.18em] uppercase text-blush-600 font-semibold">
+                <span>Detail Perawatan</span>
+                <span id="preview-duration">120 Menit</span>
+              </div>
+              <h3 id="preview-title" class="text-3xl font-semibold text-charcoal-900 mt-2">
+                Signature Full Body Massage & Rose Scrub (500K)
+              </h3>
+              <p id="preview-desc" class="text-sm text-charcoal-700 mt-3 leading-relaxed">
+                Pijat relaksasi seluruh tubuh selama 120 menit menggunakan minyak aromaterapi mawar hangat, dilengkapi lulur pencerah tubuh dan totok wajah.
+              </p>
+              <div class="mt-6 pt-5 border-t border-blush-200/80 flex items-center justify-between">
+                <div>
+                  <span class="text-[11px] uppercase tracking-wider text-charcoal-500 block">Harga Perawatan</span>
+                  <span id="preview-price" class="font-editorial text-3xl font-semibold text-charcoal-900">Rp 500.000</span>
+                </div>
+                <button id="preview-add-btn" type="button" class="px-6 py-3 rounded-full bg-blush-600 text-white text-xs tracking-[0.16em] uppercase font-semibold hover:bg-blush-900 transition-colors">
+                  Tambah ke Bag
+                </button>
+              </div>
+            </div>
+          </aside>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. HORIZONTAL EDITORIAL PACKAGES (Split Banner Cards) -->
+    <section id="rituals" class="cv-auto py-16 sm:py-24 bg-blush-50/75 border-y border-blush-200/60">
+      <div class="max-w-6xl mx-auto px-5 sm:px-8">
+        <div class="text-center max-w-xl mx-auto mb-12 sm:mb-16">
+          <span class="text-xs tracking-[0.24em] uppercase text-blush-600 font-semibold">Paket Favorit</span>
+          <h2 class="text-3xl sm:text-5xl font-medium text-charcoal-900 mt-2">Signature Beauty & Spa Packages</h2>
+          <p class="text-sm text-charcoal-700 mt-3">
+            Kombinasi perawatan paling diminati di Melinda Salon Jl. Ciawitali dengan harga paket spesial dan welcome rose tea.
+          </p>
+        </div>
+
+        <div class="space-y-6 sm:space-y-8">
+          <!-- Wide Package Card 1 (500K Massage Package Highlight) -->
+          <article class="rounded-[28px] bg-gradient-to-r from-blush-100/90 via-white to-champagne-100/60 border-2 border-champagne-500/70 p-6 sm:p-10 shadow-editorial grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-10 items-center relative">
+            <div class="lg:col-span-4">
+              <span class="inline-block px-3.5 py-1 rounded-full bg-blush-600 text-white text-[10px] tracking-[0.2em] uppercase font-semibold">
+                Paket Terlaris • 2.5 Jam
+              </span>
+              <h3 class="text-3xl sm:text-4xl font-semibold text-charcoal-900 mt-3">Royal Rose Massage 500K</h3>
+              <p class="font-editorial text-3xl font-semibold text-blush-600 mt-2">Rp 500.000</p>
+            </div>
+            <div class="lg:col-span-5 text-sm text-charcoal-700 space-y-2 border-y lg:border-y-0 lg:border-x border-blush-200/80 py-4 lg:py-0 lg:px-8">
+              <p class="font-semibold text-charcoal-900 uppercase text-xs tracking-wider mb-2">Sudah Termasuk:</p>
+              <p>• Full Body Relaxing Aromatherapy Massage (90 Menit)</p>
+              <p>• Rose & Milk Brightening Body Scrub (30 Menit)</p>
+              <p>• Totok Wajah & Free Minuman Jahe Mawar Hangat</p>
+            </div>
+            <div class="lg:col-span-3 flex lg:justify-end">
+              <button type="button" data-pkg-title="Paket Royal Rose Massage 500K (2.5 Jam)" data-pkg-price="500000" class="add-pkg-btn w-full lg:w-auto min-h-[48px] px-7 rounded-full bg-blush-600 text-white hover:bg-blush-900 text-xs tracking-[0.16em] uppercase font-semibold transition-colors shadow-sm">
+                Pilih Paket 500K
+              </button>
+            </div>
+          </article>
+
+          <!-- Wide Package Card 2 -->
+          <article class="rounded-[28px] bg-white border border-blush-200/80 p-6 sm:p-10 shadow-editorial grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-10 items-center">
+            <div class="lg:col-span-4">
+              <span class="inline-block px-3.5 py-1 rounded-full bg-blush-100 text-blush-600 text-[10px] tracking-[0.2em] uppercase font-semibold">
+                Eye & Hair Glow • 3 Jam
+              </span>
+              <h3 class="text-3xl sm:text-4xl font-semibold text-charcoal-900 mt-3">Lash & Silk Hair</h3>
+              <p class="font-editorial text-3xl font-semibold text-blush-600 mt-2">Rp 580.000</p>
+            </div>
+            <div class="lg:col-span-5 text-sm text-charcoal-700 space-y-2 border-y lg:border-y-0 lg:border-x border-blush-100 py-4 lg:py-0 lg:px-8">
+              <p class="font-semibold text-charcoal-900 uppercase text-xs tracking-wider mb-2">Sudah Termasuk:</p>
+              <p>• Natural / Wispy Eyelash Extensions (Full Set)</p>
+              <p>• Damask Rose Creambath + Pijat Punggung</p>
+              <p>• Signature Silk Blowout & Lash Spoolie Kit</p>
+            </div>
+            <div class="lg:col-span-3 flex lg:justify-end">
+              <button type="button" data-pkg-title="Paket Lash & Silk Hair (3 Jam)" data-pkg-price="580000" class="add-pkg-btn w-full lg:w-auto min-h-[48px] px-7 rounded-full border border-blush-600 text-blush-600 hover:bg-blush-600 hover:text-white text-xs tracking-[0.16em] uppercase font-semibold transition-colors">
+                Pilih Paket
+              </button>
+            </div>
+          </article>
+
+          <!-- Wide Package Card 3 -->
+          <article class="rounded-[28px] bg-white border border-blush-200/80 p-6 sm:p-10 shadow-editorial grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-10 items-center">
+            <div class="lg:col-span-4">
+              <span class="inline-block px-3.5 py-1 rounded-full bg-champagne-100 text-champagne-700 text-[10px] tracking-[0.2em] uppercase font-semibold">
+                Complete Me-Time • 4 Jam
+              </span>
+              <h3 class="text-3xl sm:text-4xl font-semibold text-charcoal-900 mt-3">Melinda Total Pamper</h3>
+              <p class="font-editorial text-3xl font-semibold text-blush-600 mt-2">Rp 850.000</p>
+            </div>
+            <div class="lg:col-span-5 text-sm text-charcoal-700 space-y-2 border-y lg:border-y-0 lg:border-x border-blush-100 py-4 lg:py-0 lg:px-8">
+              <p class="font-semibold text-charcoal-900 uppercase text-xs tracking-wider mb-2">Sudah Termasuk:</p>
+              <p>• Full Body Massage & Rose Scrub (120 Menit)</p>
+              <p>• Eyelash Extensions / Express Rose Facial</p>
+              <p>• Soft Pink Gel Manicure & Hair Blowout</p>
+            </div>
+            <div class="lg:col-span-3 flex lg:justify-end">
+              <button type="button" data-pkg-title="Paket Melinda Total Pamper (4 Jam)" data-pkg-price="850000" class="add-pkg-btn w-full lg:w-auto min-h-[48px] px-7 rounded-full border border-blush-600 text-blush-600 hover:bg-blush-600 hover:text-white text-xs tracking-[0.16em] uppercase font-semibold transition-colors">
+                Pilih Paket
+              </button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. BENTO ATELIER SHOWCASE & CLIENT JOURNAL -->
+    <section id="sanctuary" class="cv-auto py-16 sm:py-24 bg-alabaster">
+      <div class="max-w-7xl mx-auto px-5 sm:px-8">
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-5 sm:gap-6">
+          
+          <!-- Bento Tile 1: Editorial Quote Card -->
+          <div id="journal" class="md:col-span-5 rounded-[30px] bg-blush-100/80 border border-blush-200 p-8 sm:p-10 flex flex-col justify-between">
+            <div>
+              <span class="text-[11px] tracking-[0.24em] uppercase text-blush-600 font-semibold">Testimoni Klien</span>
+              <blockquote class="font-editorial text-2xl sm:text-3xl italic text-charcoal-900 leading-snug mt-5">
+                “Paket massage 500k di Melinda Salon Jl. Ciawitali juara banget! Ruangan privatnya bersih bernuansa putih-pink aesthetic, dan eyelash extensions-nya super ringan dan awet.”
+              </blockquote>
+            </div>
+            <div class="mt-8 pt-5 border-t border-blush-200">
+              <p class="text-sm font-semibold text-charcoal-900">Nadia Rahmawati</p>
+              <p class="text-xs text-charcoal-500">Pelanggan Setia • Cimahi & Bandung</p>
+            </div>
+          </div>
+
+          <!-- Bento Tile 2: Wide Interior Photo -->
+          <div class="md:col-span-7 rounded-[30px] overflow-hidden aspect-[16/10] bg-blush-100 relative">
+            <img
+              src="https://images.unsplash.com/photo-1633681926022-84c23e8cb2d6?auto=format&fit=crop&w=1000&q=80"
+              alt="Area styling rambut elegan di Melinda Salon Jl. Ciawitali"
+              width="850"
+              height="530"
+              loading="lazy"
+              decoding="async"
+              class="w-full h-full object-cover"
+            />
+            <div class="absolute inset-0 bg-gradient-to-t from-charcoal-900/55 via-transparent to-transparent flex items-end p-6 sm:p-8">
+              <div class="text-white">
+                <p class="text-[10px] tracking-[0.22em] uppercase text-blush-200">Melinda Salon Studio</p>
+                <p class="font-editorial text-2xl sm:text-3xl">Porcelain & Blush Styling Lounge</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Bento Tile 3: Facial & Massage Suite Photo -->
+          <div class="md:col-span-6 rounded-[30px] overflow-hidden aspect-[16/10] bg-blush-100 relative">
+            <img
+              src="https://images.unsplash.com/photo-1540555700478-4be289fbecef?auto=format&fit=crop&w=800&q=80"
+              alt="Ruang massage dan eyelash extensions privat di Melinda Salon"
+              width="700"
+              height="440"
+              loading="lazy"
+              decoding="async"
+              class="w-full h-full object-cover"
+            />
+            <div class="absolute inset-0 bg-gradient-to-t from-charcoal-900/55 via-transparent to-transparent flex items-end p-6 sm:p-8">
+              <div class="text-white">
+                <p class="text-[10px] tracking-[0.22em] uppercase text-blush-200">Private Treatment Room</p>
+                <p class="font-editorial text-2xl sm:text-3xl">Ruang Spa, Massage & Eyelash</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Bento Tile 4: Location & Direct Concierge Card -->
+          <div class="md:col-span-6 rounded-[30px] bg-white border border-blush-200 p-8 sm:p-10 flex flex-col justify-between shadow-editorial">
+            <div class="space-y-4">
+              <span class="text-[11px] tracking-[0.24em] uppercase text-champagne-700 font-semibold">Lokasi & Jam Buka</span>
+              <h3 class="text-3xl sm:text-4xl font-semibold text-charcoal-900">Kunjungi Melinda Salon.</h3>
+              <p class="text-sm text-charcoal-700 leading-relaxed">
+                <strong>Alamat:</strong> Jl. Ciawitali, Citeureup, Kec. Cimahi Utara, Kota Cimahi<br />
+                <strong>Jam Operasional:</strong> Setiap Hari, 09.00 – 20.00 WIB<br />
+                <strong>Layanan:</strong> Hair Care, Body Massage, Eyelash Extensions & Nail Spa
+              </p>
+            </div>
+            <div class="pt-6">
+              <button id="open-bag-cta" type="button" class="w-full sm:w-auto min-h-[48px] px-8 rounded-full bg-charcoal-900 text-white hover:bg-blush-600 text-xs tracking-[0.18em] uppercase font-semibold transition-colors">
+                Reservasi Jadwal Sekarang
+              </button>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Minimalist Footer -->
+  <footer class="bg-blush-50 border-t border-blush-200/80 py-12 text-charcoal-700">
+    <div class="max-w-7xl mx-auto px-5 sm:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs">
+      <span class="font-editorial text-xl font-semibold tracking-[0.16em] uppercase text-charcoal-900">Melinda Salon</span>
+      <p class="text-charcoal-500 text-center">Jl. Ciawitali • © 2026 Melinda Salon. All Rights Reserved.</p>
+      <span class="tracking-[0.18em] uppercase text-champagne-700 font-semibold">@melindasalon.ciawitali</span>
+    </div>
+  </footer>
+
+  <!-- Mobile Bottom Sticky Bar -->
+  <div class="md:hidden fixed bottom-0 inset-x-0 z-40 bg-white/95 border-t border-blush-200 px-4 py-2.5 pb-[calc(0.625rem+env(safe-area-inset-bottom))] shadow-[0_-6px_20px_rgba(36,27,30,0.06)]">
+    <div class="flex items-center gap-2.5">
+      <a href="#editorial-menu" class="min-h-[44px] px-4 rounded-full border border-blush-200 bg-blush-50 text-charcoal-900 text-xs tracking-[0.12em] uppercase font-semibold inline-flex items-center justify-center">
+        Menu
+      </a>
+      <button id="mobile-bag-bar-btn" type="button" class="flex-1 min-h-[44px] px-5 rounded-full bg-blush-600 text-white text-xs tracking-[0.15em] uppercase font-semibold inline-flex items-center justify-center gap-2 active:bg-blush-900">
+        <span>Booking Bag (<span id="mobile-bag-count">0</span>)</span>
+        <span>• Reservasi</span>
+      </button>
+    </div>
+  </div>
+
+  <!-- SLIDE-OVER BOOKING BAG & RESERVATION DRAWER -->
+  <div id="bag-overlay" class="fixed inset-0 z-50 hidden bg-charcoal-900/45 transition-opacity" aria-hidden="true"></div>
+
+  <aside id="ritual-drawer" role="dialog" aria-modal="true" aria-labelledby="drawer-title" class="fixed inset-y-0 right-0 z-50 w-full max-w-md bg-alabaster shadow-drawer translate-x-full transition-transform duration-300 flex flex-col">
+    <!-- Drawer Header -->
+    <div class="px-6 py-5 border-b border-blush-200 flex items-center justify-between bg-blush-50/70">
+      <div>
+        <span class="text-[10px] tracking-[0.22em] uppercase text-blush-600 font-semibold block">Melinda Salon • Jl. Ciawitali</span>
+        <h2 id="drawer-title" class="font-editorial text-2xl font-semibold text-charcoal-900">Booking Bag</h2>
+      </div>
+      <button id="close-bag-btn" type="button" aria-label="Tutup keranjang" class="w-10 h-10 rounded-full border border-blush-200 bg-white flex items-center justify-center text-charcoal-900 hover:bg-blush-100">
+        <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M6 18 18 6M6 6l12 12" />
+        </svg>
+      </button>
+    </div>
+
+    <!-- Drawer Scrollable Body -->
+    <div class="flex-1 overflow-y-auto p-6 space-y-6">
+      <!-- Selected Treatments List -->
+      <div>
+        <div class="flex items-center justify-between mb-3">
+          <h3 class="text-xs tracking-[0.16em] uppercase font-semibold text-charcoal-700">Layanan Terpilih</h3>
+          <button id="clear-bag-btn" type="button" class="text-xs text-blush-600 hover:underline hidden">Hapus Semua</button>
+        </div>
+
+        <div id="bag-items-container" class="space-y-3">
+          <!-- Populated by JS -->
+        </div>
+
+        <div id="bag-total-box" class="hidden mt-4 p-4 rounded-2xl bg-blush-50 border border-blush-200 flex items-center justify-between">
+          <span class="text-xs tracking-[0.14em] uppercase font-semibold text-charcoal-700">Estimasi Total</span>
+          <span id="bag-total-price" class="font-editorial text-2xl font-semibold text-charcoal-900">Rp 0</span>
+        </div>
+      </div>
+
+      <!-- Reservation Form inside Drawer -->
+      <form id="drawer-booking-form" class="space-y-4 pt-4 border-t border-blush-200" novalidate>
+        <h3 class="text-xs tracking-[0.16em] uppercase font-semibold text-charcoal-700">Detail Jadwal Kunjungan</h3>
+
+        <div>
+          <label for="drawer-name" class="block text-xs font-medium text-charcoal-700 mb-1.5">Nama Lengkap *</label>
+          <input type="text" id="drawer-name" required placeholder="Contoh: Rina Marlina" class="w-full min-h-[46px] px-4 py-2.5 rounded-xl bg-white border border-blush-200 text-base sm:text-sm focus:outline-none focus:border-blush-600" />
+        </div>
+
+        <div>
+          <label for="drawer-phone" class="block text-xs font-medium text-charcoal-700 mb-1.5">Nomor WhatsApp *</label>
+          <input type="tel" id="drawer-phone" required inputmode="tel" placeholder="0812-xxxx-xxxx" class="w-full min-h-[46px] px-4 py-2.5 rounded-xl bg-white border border-blush-200 text-base sm:text-sm focus:outline-none focus:border-blush-600" />
+        </div>
+
+        <div class="grid grid-cols-2 gap-3">
+          <div>
+            <label for="drawer-date" class="block text-xs font-medium text-charcoal-700 mb-1.5">Tanggal *</label>
+            <input type="date" id="drawer-date" required class="w-full min-h-[46px] px-3 py-2.5 rounded-xl bg-white border border-blush-200 text-base sm:text-sm focus:outline-none focus:border-blush-600" />
+          </div>
+          <div>
+            <label for="drawer-time" class="block text-xs font-medium text-charcoal-700 mb-1.5">Jam Kedatangan</label>
+            <select id="drawer-time" class="w-full min-h-[46px] px-3 py-2.5 rounded-xl bg-white border border-blush-200 text-base sm:text-sm focus:outline-none focus:border-blush-600">
+              <option value="10:00 WIB">10:00 WIB</option>
+              <option value="13:00 WIB">13:00 WIB</option>
+              <option value="15:30 WIB">15:30 WIB</option>
+              <option value="18:00 WIB">18:00 WIB</option>
+            </select>
+          </div>
+        </div>
+
+        <button type="submit" class="w-full min-h-[50px] rounded-full bg-blush-600 text-white text-xs tracking-[0.18em] uppercase font-semibold hover:bg-blush-900 transition-colors shadow-editorial">
+          Konfirmasi Reservasi
+        </button>
+
+        <div id="drawer-feedback" role="status" aria-live="polite" class="hidden p-4 rounded-2xl text-sm leading-relaxed"></div>
+      </form>
+    </div>
+  </aside>
+
+  <!-- Interactive Script -->
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const formatIDR = (num) => 'Rp ' + Number(num).toLocaleString('id-ID');
+
+      // State: Booking Bag
+      let ritualBag = [];
+      let currentSpotlight = {
+        title: 'Signature Full Body Massage & Rose Scrub (500K)',
+        price: 500000
+      };
+
+      // DOM References
+      const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+      const mobileMenu = document.getElementById('mobile-menu');
+      const drawer = document.getElementById('ritual-drawer');
+      const overlay = document.getElementById('bag-overlay');
+      const bagCountEl = document.getElementById('bag-count');
+      const mobileBagCountEl = document.getElementById('mobile-bag-count');
+      const bagContainer = document.getElementById('bag-items-container');
+      const bagTotalBox = document.getElementById('bag-total-box');
+      const bagTotalPrice = document.getElementById('bag-total-price');
+      const clearBagBtn = document.getElementById('clear-bag-btn');
+
+      // 1. Mobile Navigation Toggle
+      mobileMenuBtn.addEventListener('click', () => {
+        const isHidden = mobileMenu.classList.toggle('hidden');
+        mobileMenuBtn.setAttribute('aria-expanded', String(!isHidden));
+      });
+      mobileMenu.querySelectorAll('a').forEach(a => {
+        a.addEventListener('click', () => {
+          mobileMenu.classList.add('hidden');
+          mobileMenuBtn.setAttribute('aria-expanded', 'false');
+        });
+      });
+
+      // 2. Drawer Open / Close
+      const openDrawer = () => {
+        overlay.classList.remove('hidden');
+        drawer.classList.remove('translate-x-full');
+        document.body.style.overflow = 'hidden';
+      };
+      const closeDrawer = () => {
+        drawer.classList.add('translate-x-full');
+        overlay.classList.add('hidden');
+        document.body.style.overflow = '';
+      };
+
+      document.getElementById('open-bag-btn').addEventListener('click', openDrawer);
+      document.getElementById('open-bag-cta').addEventListener('click', openDrawer);
+      document.getElementById('mobile-bag-bar-btn').addEventListener('click', openDrawer);
+      document.getElementById('close-bag-btn').addEventListener('click', closeDrawer);
+      overlay.addEventListener('click', closeDrawer);
+
+      // 3. Render Booking Bag
+      const renderBag = () => {
+        bagCountEl.textContent = ritualBag.length;
+        mobileBagCountEl.textContent = ritualBag.length;
+
+        if (ritualBag.length === 0) {
+          bagContainer.innerHTML = `
+            <div class="p-6 rounded-2xl border border-dashed border-blush-300 text-center text-sm text-charcoal-500">
+              Belum ada layanan dipilih. Silakan pilih perawatan dari <strong>Menu Perawatan</strong> atau <strong>Paket Favorit</strong>.
+            </div>
+          `;
+          bagTotalBox.classList.add('hidden');
+          clearBagBtn.classList.add('hidden');
+          return;
+        }
+
+        clearBagBtn.classList.remove('hidden');
+        bagTotalBox.classList.remove('hidden');
+
+        let total = 0;
+        bagContainer.innerHTML = ritualBag.map((item, idx) => {
+          total += item.price;
+          return `
+            <div class="p-3.5 rounded-2xl bg-white border border-blush-200 flex items-center justify-between gap-3">
+              <div>
+                <p class="text-sm font-semibold text-charcoal-900 leading-snug">${item.title}</p>
+                <p class="text-xs text-blush-600 font-medium mt-0.5">${formatIDR(item.price)}</p>
+              </div>
+              <button type="button" data-remove-idx="${idx}" aria-label="Hapus ${item.title}" class="w-8 h-8 rounded-full bg-blush-50 text-charcoal-500 hover:bg-blush-600 hover:text-white flex items-center justify-center shrink-0 transition-colors">
+                ×
+              </button>
+            </div>
+          `;
+        }).join('');
+
+        bagTotalPrice.textContent = formatIDR(total);
+
+        bagContainer.querySelectorAll('[data-remove-idx]').forEach(btn => {
+          btn.addEventListener('click', () => {
+            const index = Number(btn.getAttribute('data-remove-idx'));
+            ritualBag.splice(index, 1);
+            renderBag();
+          });
+        });
+      };
+
+      const addItemToBag = (title, price) => {
+        ritualBag.push({ title, price: Number(price) });
+        renderBag();
+        openDrawer();
+      };
+
+      clearBagBtn.addEventListener('click', () => {
+        ritualBag = [];
+        renderBag();
+      });
+
+      // 4. Interactive Treatment Index (Filter + Desktop Hover/Click Spotlight + Add to Bag)
+      const catTabs = document.querySelectorAll('.cat-tab');
+      const treatmentRows = document.querySelectorAll('.treatment-row');
+      const previewImg = document.getElementById('preview-img');
+      const previewDuration = document.getElementById('preview-duration');
+      const previewTitle = document.getElementById('preview-title');
+      const previewDesc = document.getElementById('preview-desc');
+      const previewPrice = document.getElementById('preview-price');
+      const previewAddBtn = document.getElementById('preview-add-btn');
+
+      catTabs.forEach(tab => {
+        tab.addEventListener('click', () => {
+          const selectedCat = tab.getAttribute('data-cat');
+          catTabs.forEach(t => {
+            t.classList.remove('bg-charcoal-900', 'text-white');
+            t.classList.add('bg-blush-50', 'text-charcoal-700', 'border', 'border-blush-200');
+            t.setAttribute('aria-selected', 'false');
+          });
+          tab.classList.remove('bg-blush-50', 'text-charcoal-700', 'border', 'border-blush-200');
+          tab.classList.add('bg-charcoal-900', 'text-white');
+          tab.setAttribute('aria-selected', 'true');
+
+          treatmentRows.forEach(row => {
+            const match = selectedCat === 'all' || row.getAttribute('data-cat') === selectedCat;
+            row.classList.toggle('hidden', !match);
+          });
+        });
+      });
+
+      treatmentRows.forEach(row => {
+        const updateSpotlight = () => {
+          const title = row.getAttribute('data-title');
+          const desc = row.getAttribute('data-desc');
+          const duration = row.getAttribute('data-duration');
+          const price = Number(row.getAttribute('data-price'));
+          const img = row.getAttribute('data-img');
+
+          currentSpotlight = { title, price };
+          if (previewImg) previewImg.src = img;
+          if (previewDuration) previewDuration.textContent = duration;
+          if (previewTitle) previewTitle.textContent = title;
+          if (previewDesc) previewDesc.textContent = desc;
+          if (previewPrice) previewPrice.textContent = formatIDR(price);
+        };
+
+        row.addEventListener('mouseenter', updateSpotlight);
+        row.addEventListener('click', (e) => {
+          if (e.target.closest('.add-to-bag-btn')) {
+            addItemToBag(row.getAttribute('data-title'), row.getAttribute('data-price'));
+          } else {
+            updateSpotlight();
+          }
+        });
+      });
+
+      if (previewAddBtn) {
+        previewAddBtn.addEventListener('click', () => {
+          addItemToBag(currentSpotlight.title, currentSpotlight.price);
+        });
+      }
+
+      // Package & Quick Booking Buttons
+      document.querySelectorAll('.add-pkg-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          addItemToBag(btn.getAttribute('data-pkg-title'), btn.getAttribute('data-pkg-price'));
+        });
+      });
+
+      document.querySelectorAll('[data-quick-book]').forEach(btn => {
+        btn.addEventListener('click', () => {
+          addItemToBag(btn.getAttribute('data-quick-book'), btn.getAttribute('data-quick-price') || 500000);
+        });
+      });
+
+      // 5. Minimum Date & Drawer Form Submission
+      const drawerDate = document.getElementById('drawer-date');
+      if (drawerDate) {
+        drawerDate.setAttribute('min', new Date().toISOString().split('T')[0]);
+      }
+
+      const drawerForm = document.getElementById('drawer-booking-form');
+      const drawerFeedback = document.getElementById('drawer-feedback');
+
+      drawerForm.addEventListener('submit', (e) => {
+        e.preventDefault();
+        const name = document.getElementById('drawer-name').value.trim();
+        const phone = document.getElementById('drawer-phone').value.trim();
+        const date = drawerDate.value;
+        const time = document.getElementById('drawer-time').value;
+
+        if (!name || !phone || !date) {
+          drawerFeedback.className = 'p-4 rounded-2xl bg-blush-100 border border-blush-400 text-blush-900 text-sm';
+          drawerFeedback.textContent = 'Mohon lengkapi nama, nomor WhatsApp, dan tanggal kunjungan Anda.';
+          drawerFeedback.classList.remove('hidden');
+          return;
+        }
+
+        const chosenList = ritualBag.length > 0
+          ? ritualBag.map(i => i.title).join(', ')
+          : 'Paket Royal Rose Massage 500K';
+
+        drawerFeedback.className = 'p-4 rounded-2xl bg-blush-50 border border-champagne-500 text-charcoal-900 text-sm leading-relaxed';
+        drawerFeedback.innerHTML = `
+          <p class="font-semibold text-blush-600 mb-1">Reservasi Melinda Salon Diterima</p>
+          <p>Terima kasih, <strong>${name}</strong>. Permintaan untuk <strong>${chosenList}</strong> di <strong>Melinda Salon Jl. Ciawitali</strong> pada <strong>${date}</strong> (${time}) akan segera dikonfirmasi ke WhatsApp <strong>${phone}</strong>.</p>
+        `;
+        drawerFeedback.classList.remove('hidden');
+        ritualBag = [];
+        renderBag();
+        drawerForm.reset();
+      });
+
+      // Initial render
+      renderBag();
+    });
+  </script>
+</body>
+</html>
